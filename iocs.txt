@@ -1,0 +1,7 @@
+# made-up threat intel list for testing. every indicator is fake:
+# IPs are RFC 5737 documentation ranges, domains use .example TLDs, hash is made up.
+ip,203.0.113.77
+ip,198.51.100.201
+domain,evil-c2.example.com
+domain,free-prizes.example.net
+hash,44d88612fea8a8f36de82e1278abb02f

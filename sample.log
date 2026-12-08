@@ -1,0 +1,11 @@
+# made-up log for testing the matcher. not from a real system.
+Dec  8 09:01:12 web1 sshd[2210]: Accepted password for hamid from 10.0.0.5 port 51220 ssh2
+Dec  8 09:03:44 web1 named[881]: client 192.0.2.15#53310: query: www.wikipedia.org A
+Dec  8 09:05:02 web1 named[881]: client 192.0.2.15#53311: query: evil-c2.example.com A
+Dec  8 09:05:03 web1 firewall: OUTBOUND tcp 10.0.0.44:49120 -> 203.0.113.77:4444
+Dec  8 09:07:31 web1 sshd[2290]: Failed password for root from 203.0.113.77 port 41200 ssh2
+Dec  8 09:08:15 web1 sshd[2295]: Failed password for root from 203.0.113.77 port 41244 ssh2
+Dec  8 09:11:56 web1 named[881]: client 192.0.2.16#53320: query: mail.google.com A
+Dec  8 09:14:22 web1 av: scanned /home/hamid/Downloads/setup.exe sha256=9f86d081884c7d659a2feaa0c55ad015a3 ok
+Dec  8 09:15:40 web1 av: scanned /tmp/invoice.pdf.exe sha256=44d88612fea8a8f36de82e1278abb02f QUARANTINED
+Dec  8 09:18:03 web1 firewall: OUTBOUND tcp 10.0.0.44:49155 -> 198.51.100.201:8080
